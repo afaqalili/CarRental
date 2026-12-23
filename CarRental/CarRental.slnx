@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CarRental.Business/CarRental.Business.csproj" />
+  <Project Path="CarRental.ConsoleApp/CarRental.ConsoleApp.csproj" />
+  <Project Path="CarRental.Core/CarRental.Core.csproj" />
+  <Project Path="CarRental.Data/CarRental.Data.csproj" />
+</Solution>
