@@ -57,11 +57,7 @@ public class CarService : ICarService
     public void Update(int id, UpdateCarDto car)
     {
         Car currentCar = CarRentalContext.Cars.Where(c => c.Id == id).First();
-        //Car car1 = new()
-        //{
-        //    DailyPrice = currentCar.DailyPrice,
-        //    isMaintenance =currentCar.isMaintenance,
-        //};
+        
         currentCar.DailyPrice = car.DailyPrice;
         currentCar.isMaintenance = car.isMaintenance;
         Console.WriteLine("deyisiklik oldu");

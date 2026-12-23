@@ -13,8 +13,8 @@ public static class CarRentalContext
     Model ="M5",
     Year= 2020,
     DailyPrice = 150,
-    Fuel = FuelType.Hybrid,
-   
+    Fuel = FuelType.Hybrid
+
 
 },
 new Car ()
@@ -23,20 +23,23 @@ new Car ()
     Model ="M52",
     Year= 2020,
     DailyPrice = 170,
-    Fuel = FuelType.Hybrid,
-   
+    Fuel = FuelType.Hybrid
+
 },
-new Car ()
-{
-    Brand= "Mercedes",
-    Model ="ecl",
-    Year= 2020,
+new Car()
+    {
+        Brand = "Mercedes",
+    Model = "ecl",
+    Year = 2020,
     DailyPrice = 270,
-    Fuel = FuelType.Diesel,
-   
+    Fuel = FuelType.Diesel
+
+    }
     };
+
+
+
     public static List<Customer> Customers { get; set; } = new List<Customer>();
     public static List<Rental> Rentals { get; set; } = new List<Rental>();
-
-   
 }
+
